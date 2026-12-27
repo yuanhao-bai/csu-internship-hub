@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T02:23:24.227Z",
+  "generatedAt": "2026-12-27T01:32:35.151Z",
   "note": "Automatically generated. Items keep titles, summaries, source names and original links only.",
   "counts": {
-    "total": 190,
-    "safety": 52,
-    "mining": 68,
-    "underground": 70,
-    "job": 181,
+    "total": 203,
+    "safety": 58,
+    "mining": 70,
+    "underground": 75,
+    "job": 194,
     "social": 9
   },
   "errors": [
@@ -14,19 +14,43 @@
       "source": "应届生求职网",
       "major": "safety",
       "query": "安全工程 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "前程无忧",
+      "major": "safety",
+      "query": "EHS 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "safety",
       "query": "EHS 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "safety",
+      "query": "EHS 实习",
+      "message": "fetch failed"
+    },
+    {
+      "source": "前程无忧",
+      "major": "safety",
+      "query": "HSE 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "safety",
       "query": "HSE 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "safety",
+      "query": "HSE 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
@@ -35,46 +59,82 @@
       "message": "fetch failed"
     },
     {
-      "source": "前程无忧",
+      "source": "猎聘",
       "major": "safety",
-      "query": "安全工程 面经",
+      "query": "安全评价 实习",
       "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "safety",
       "query": "安全工程 面经",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "safety",
+      "query": "安全工程 面经",
+      "message": "fetch failed"
+    },
+    {
+      "source": "前程无忧",
+      "major": "mining",
+      "query": "采矿工程 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "mining",
       "query": "采矿工程 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "mining",
+      "query": "采矿工程 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "mining",
       "query": "矿山 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "mining",
       "query": "智能矿山 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "mining",
+      "query": "智能矿山 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "mining",
       "query": "采矿工程 面经",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "mining",
+      "query": "采矿工程 面经",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
       "major": "mining",
       "query": "矿业 校招",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "mining",
+      "query": "矿业 校招",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
@@ -83,10 +143,28 @@
       "message": "fetch failed"
     },
     {
+      "source": "猎聘",
+      "major": "underground",
+      "query": "城市地下空间工程 实习",
+      "message": "fetch failed"
+    },
+    {
       "source": "应届生求职网",
       "major": "underground",
       "query": "盾构 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "underground",
+      "query": "盾构 实习",
+      "message": "fetch failed"
+    },
+    {
+      "source": "前程无忧",
+      "major": "underground",
+      "query": "隧道 实习",
+      "message": "fetch failed"
     },
     {
       "source": "应届生求职网",
@@ -101,10 +179,22 @@
       "message": "fetch failed"
     },
     {
+      "source": "猎聘",
+      "major": "underground",
+      "query": "地铁工程 实习",
+      "message": "fetch failed"
+    },
+    {
       "source": "应届生求职网",
       "major": "underground",
       "query": "基坑监测 实习",
-      "message": "HTTP 404"
+      "message": "fetch failed"
+    },
+    {
+      "source": "猎聘",
+      "major": "underground",
+      "query": "基坑监测 实习",
+      "message": "fetch failed"
     }
   ],
   "items": [
@@ -175,47 +265,91 @@
       "status": "seed"
     },
     {
-      "id": "8daf92c89559c929",
+      "id": "80957c7d19e817d5",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "安全实习&#xef7c",
+      "title": "安全实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_huvfistxvrhv?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "b0dde5f08d77c3de",
+      "id": "4fbde7a5d4e5305d",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xe5b2&#xebc2实习&#xef7c",
+      "title": "&#xf390&#xf216实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_qxyaqutiehiq?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "0751846f9a5eb1df",
+      "id": "8a8f38e4e69668a5",
       "major": "safety",
       "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "大模型数据（数学方向）实习生 - AI数据与安全",
-      "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC469217510J40899115601.htm",
+      "platform": "实习僧",
+      "source": "实习僧",
+      "title": "安全开发实习&#xed98",
+      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.shixiseng.com/intern/inn_tilcskhyxiyd?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "1703e2491666a4c1",
+      "id": "d4542011e62a6c99",
+      "major": "safety",
+      "category": "job",
+      "platform": "实习僧",
+      "source": "实习僧",
+      "title": "隐私安全实习&#xed98",
+      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.shixiseng.com/intern/inn_frtftbsbkubg?pcm=pc_SearchList",
+      "status": "auto"
+    },
+    {
+      "id": "af992ceee1d5cc6e",
       "major": "safety",
       "category": "job",
       "platform": "智联招聘",
       "source": "智联招聘",
-      "title": "运维工程师实习助理",
+      "title": "岩土勘察助理工程师",
       "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CCL1500839660J40892269807.htm",
+      "url": "https://www.zhaopin.com/jobdetail/CCL1500678000J40659062506.htm",
+      "status": "auto"
+    },
+    {
+      "id": "195fbfe5d275e793",
+      "major": "safety",
+      "category": "job",
+      "platform": "智联招聘",
+      "source": "智联招聘",
+      "title": "大模型数据实习生（生物/医学方向） - AI数据与安全",
+      "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.zhaopin.com/jobdetail/CC469217510J40899117301.htm",
+      "status": "auto"
+    },
+    {
+      "id": "68228873456529f6",
+      "major": "safety",
+      "category": "job",
+      "platform": "智联招聘",
+      "source": "智联招聘",
+      "title": "电气工艺助理工程师 (MJ001180)",
+      "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.zhaopin.com/jobdetail/CC334402310J41058366702.htm",
+      "status": "auto"
+    },
+    {
+      "id": "3931a96d9330c73f",
+      "major": "safety",
+      "category": "job",
+      "platform": "智联招聘",
+      "source": "智联招聘",
+      "title": "电气自动化工程师助理",
+      "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.zhaopin.com/jobdetail/CCL1483589400J40917238105.htm",
       "status": "auto"
     },
     {
@@ -227,17 +361,6 @@
       "title": "海洋经济研究所研究员（实习生）",
       "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.zhaopin.com/jobdetail/CC460899710J40940870903.htm",
-      "status": "auto"
-    },
-    {
-      "id": "a226736181ecacef",
-      "major": "safety",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "技术（研发助理、技术应用）",
-      "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CCL1319207440J40897040207.htm",
       "status": "auto"
     },
     {
@@ -274,47 +397,25 @@
       "status": "fallback"
     },
     {
-      "id": "a4d2a0c0e2f5cbd0",
+      "id": "9c23fcd89c92a661",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "主播招商专员招聘",
+      "title": "排版技术总监招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpzbzszy3t7r/",
+      "url": "https://www.liepin.com/zppbjszj8r7f/",
       "status": "auto"
     },
     {
-      "id": "f7e82ac6c91b6559",
+      "id": "81d1c56336b0c584",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "漫画产品经理招聘",
+      "title": "初中数学主管招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpmhcpjl10u10g/",
-      "status": "auto"
-    },
-    {
-      "id": "0e82459bf4b32e0a",
-      "major": "safety",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "市场部条线副总招聘",
-      "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpscbtxfz5g3l/",
-      "status": "auto"
-    },
-    {
-      "id": "d60872ce6ecd680b",
-      "major": "safety",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "反洗钱调查专员招聘",
-      "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpfxqdczy1z9m/",
+      "url": "https://www.liepin.com/zpczsxzg2j6z/",
       "status": "auto"
     },
     {
@@ -329,80 +430,102 @@
       "status": "auto"
     },
     {
-      "id": "6759abba526793d0",
+      "id": "615d7cefee5dee03",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "经销商发展主管招聘",
+      "title": "家具建材仓库管理招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpjxsfzzg7n6x/",
+      "url": "https://www.liepin.com/zpjjjcckgl6f5a/",
       "status": "auto"
     },
     {
-      "id": "16778b07828eeb76",
+      "id": "f1ab65db2b259943",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "推拿技师足疗技师招聘",
+      "title": "钢结构检测组长招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zptnjszljs2f3s/",
+      "url": "https://www.liepin.com/zpgjgjczc2l8o/",
       "status": "auto"
     },
     {
-      "id": "c5cf781c83f4aa29",
+      "id": "14c4d2e7de763eaf",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "应用集成架构师招聘",
+      "title": "银行生态BD招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpyyjcjgs10v7n/",
+      "url": "https://www.liepin.com/zpyxstbdi7z5/",
       "status": "auto"
     },
     {
-      "id": "79cec24a69f6a1dc",
+      "id": "f9b299f562533dc0",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "海外站外推广专员招聘",
+      "title": "咖啡会所服务员招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zphwzwtgzy10t6z/",
+      "url": "https://www.liepin.com/zpkfhsfwy7m5a/",
       "status": "auto"
     },
     {
-      "id": "ff7bd9fa433601fd",
+      "id": "445aaeb1040471f2",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "电动工具产品设计招聘",
+      "title": "销售绩效专员招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpddgjcpsj2t9k/",
+      "url": "https://www.liepin.com/zpxsjxzyh3x9/",
       "status": "auto"
     },
     {
-      "id": "73883a24b2c6df07",
+      "id": "d2e2cde33ff45c75",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "肉食品销售经理招聘",
+      "title": "质量项目管理招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zprspxsjl6b5a/",
+      "url": "https://www.liepin.com/zpzlxmglv8u8/",
       "status": "auto"
     },
     {
-      "id": "fce424990d05b780",
+      "id": "21164a02e542bdda",
       "major": "safety",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "顺德龙江电商运营招聘",
+      "title": "筹备营业部负责人招聘",
       "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpsdljdsyy5f2t/",
+      "url": "https://www.liepin.com/zpcbyybfzrp8x3/",
+      "status": "auto"
+    },
+    {
+      "id": "a7d7d1b12be1de9d",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "ATE测试实习生招聘",
+      "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpatecssxso8z5/",
+      "status": "auto"
+    },
+    {
+      "id": "e477074e22c6c1d3",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "游戏三维渲染师招聘",
+      "summary": "来自 猎聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpyxswzrso7c9/",
       "status": "auto"
     },
     {
@@ -428,34 +551,23 @@
       "status": "search-page"
     },
     {
-      "id": "284d03ef29cff1a5",
+      "id": "ffc67cd001de7f13",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xea89&#xe97c&#xf67f实习&#xef7c",
-      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_hli6hyndyetu?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "26d2feda9dead47b",
-      "major": "safety",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "&#xea89&#xe97c&#xf67f管理实习&#xef7c",
+      "title": "&#xf482&#xf07e&#xf827管理实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_6cguppyvt8x6?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "4c083c1b00235e57",
+      "id": "c8d43d5f9056665a",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xea89&#xe97c&#xf67f助理实习&#xef7c-&#xe2d1",
+      "title": "&#xf482&#xf07e&#xf827助理实习&#xed98-&#xe212",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_vgpotc6k8rug?pcm=pc_SearchList",
       "status": "auto"
@@ -516,6 +628,17 @@
       "status": "auto"
     },
     {
+      "id": "62ea87b0f62ea340",
+      "major": "safety",
+      "category": "job",
+      "platform": "前程无忧",
+      "source": "前程无忧",
+      "title": "前程无忧：EHS 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://we.51job.com/pc/search?keyword=EHS%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
       "id": "278bec16ade26f11",
       "major": "safety",
       "category": "job",
@@ -527,12 +650,23 @@
       "status": "fallback"
     },
     {
-      "id": "302cf1de62e68c94",
+      "id": "545c03995459ee0e",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：EHS 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=EHS%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
+      "id": "703d2a7300c8cd7f",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xe97c&#xf67f&#xea89实习&#xef7c",
+      "title": "&#xf07e&#xf827&#xf482实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_zb4uomtyae96?pcm=pc_SearchList",
       "status": "auto"
@@ -593,6 +727,17 @@
       "status": "auto"
     },
     {
+      "id": "66ac87405146192f",
+      "major": "safety",
+      "category": "job",
+      "platform": "前程无忧",
+      "source": "前程无忧",
+      "title": "前程无忧：HSE 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://we.51job.com/pc/search?keyword=HSE%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
       "id": "adc739e76fe53451",
       "major": "safety",
       "category": "job",
@@ -604,80 +749,80 @@
       "status": "fallback"
     },
     {
-      "id": "334ca0bcda6b789b",
+      "id": "b0b0f23b877cb804",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：HSE 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=HSE%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
+      "id": "60fb9fd402ed7948",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "基金评价实习&#xef7c",
+      "title": "基金评价实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_5jicjzdbylxq?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "f2a1ae98d6fcbf8e",
+      "id": "4406e7d4fca24d36",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "量化实习&#xef7c（基金产品评价方向）",
+      "title": "量化实习&#xed98（基金产品评价方向）",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_7blwmi6jyfjy?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "596fcae6a59764c7",
+      "id": "bd2904a34d51082a",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "评价运营实习&#xef7c - 抖音&#xef7c活服务",
+      "title": "评价运营实习&#xed98 - 抖音&#xed98活服务",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_x2wzap2pyb5h?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "1b46e218aeadc207",
+      "id": "743c1a746122d6b0",
       "major": "safety",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "安全开发实习&#xef7c",
-      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_tilcskhyxiyd?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "30d12b80190dc541",
-      "major": "safety",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "隐私安全实习&#xef7c",
-      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_frtftbsbkubg?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "bef2e34bdbf778e8",
-      "major": "safety",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "&#xf53b&#xe802安全实习&#xef7c",
+      "title": "&#xe05c&#xe28b安全实习&#xed98",
       "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_qqarsztqi9s7?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "195fbfe5d275e793",
+      "id": "64b3faf90ccebc30",
+      "major": "safety",
+      "category": "job",
+      "platform": "实习僧",
+      "source": "实习僧",
+      "title": "安全环保实习&#xed98",
+      "summary": "来自 实习僧 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.shixiseng.com/intern/inn_alhfauiby8gz?pcm=pc_SearchList",
+      "status": "auto"
+    },
+    {
+      "id": "0751846f9a5eb1df",
       "major": "safety",
       "category": "job",
       "platform": "智联招聘",
       "source": "智联招聘",
-      "title": "大模型数据实习生（生物/医学方向） - AI数据与安全",
+      "title": "大模型数据（数学方向）实习生 - AI数据与安全",
       "summary": "来自 智联招聘 的安全工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC469217510J40899117301.htm",
+      "url": "https://www.zhaopin.com/jobdetail/CC469217510J40899115601.htm",
       "status": "auto"
     },
     {
@@ -692,6 +837,17 @@
       "status": "fallback"
     },
     {
+      "id": "3a159fbace6c2d60",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：安全评价 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E5%AE%89%E5%85%A8%E8%AF%84%E4%BB%B7%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
       "id": "1f1ff084168ff169",
       "major": "safety",
       "category": "job",
@@ -703,17 +859,6 @@
       "status": "auto"
     },
     {
-      "id": "38fb496464a39465",
-      "major": "safety",
-      "category": "job",
-      "platform": "前程无忧",
-      "source": "前程无忧",
-      "title": "前程无忧：安全工程 面经",
-      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
-      "url": "https://we.51job.com/pc/search?keyword=%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%20%E9%9D%A2%E7%BB%8F",
-      "status": "fallback"
-    },
-    {
       "id": "0ed1c70072818f35",
       "major": "safety",
       "category": "job",
@@ -722,6 +867,17 @@
       "title": "应届生求职网：安全工程 面经",
       "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
       "url": "https://www.yingjiesheng.com/so.php?word=%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%20%E9%9D%A2%E7%BB%8F",
+      "status": "fallback"
+    },
+    {
+      "id": "a1a74d4e30ccebd2",
+      "major": "safety",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：安全工程 面经",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%20%E9%9D%A2%E7%BB%8F",
       "status": "fallback"
     },
     {
@@ -835,15 +991,15 @@
       "status": "auto"
     },
     {
-      "id": "0d28bc9852756d5b",
+      "id": "86c186cedfe4603f",
       "major": "mining",
       "category": "job",
       "platform": "前程无忧",
       "source": "前程无忧",
-      "title": "前程无忧：采矿工程相关结果页",
-      "summary": "已抓取到 前程无忧 的公开搜索页，但页面结构限制了列表解析，请打开原页面查看最新结果。",
+      "title": "前程无忧：采矿工程 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
       "url": "https://we.51job.com/pc/search?keyword=%E9%87%87%E7%9F%BF%E5%B7%A5%E7%A8%8B%20%E5%AE%9E%E4%B9%A0",
-      "status": "search-page"
+      "status": "fallback"
     },
     {
       "id": "feee776e89a2c2a2",
@@ -857,136 +1013,15 @@
       "status": "fallback"
     },
     {
-      "id": "43711ff7ef01d185",
+      "id": "6f44c79dd41c22c0",
       "major": "mining",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "主播招商专员招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpzbzszy3t7r/",
-      "status": "auto"
-    },
-    {
-      "id": "15adebfcd44e94db",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "漫画产品经理招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpmhcpjl10u10g/",
-      "status": "auto"
-    },
-    {
-      "id": "7c204cf4488176e2",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "市场部条线副总招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpscbtxfz5g3l/",
-      "status": "auto"
-    },
-    {
-      "id": "dfdfdbf74eca1912",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "反洗钱调查专员招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpfxqdczy1z9m/",
-      "status": "auto"
-    },
-    {
-      "id": "50ed94e5f93833ba",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "新市场销售工程师招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpxscxsgcs8o5m/",
-      "status": "auto"
-    },
-    {
-      "id": "17688badfdc8101f",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "经销商发展主管招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpjxsfzzg7n6x/",
-      "status": "auto"
-    },
-    {
-      "id": "58b2617c2a1dd93c",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "推拿技师足疗技师招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zptnjszljs2f3s/",
-      "status": "auto"
-    },
-    {
-      "id": "f9661b58ca6bf301",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "应用集成架构师招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpyyjcjgs10v7n/",
-      "status": "auto"
-    },
-    {
-      "id": "9ee35de6311de30a",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "海外站外推广专员招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zphwzwtgzy10t6z/",
-      "status": "auto"
-    },
-    {
-      "id": "bb5342f1689ee8e9",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "电动工具产品设计招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpddgjcpsj2t9k/",
-      "status": "auto"
-    },
-    {
-      "id": "743033cf10b19820",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "肉食品销售经理招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zprspxsjl6b5a/",
-      "status": "auto"
-    },
-    {
-      "id": "96817900b970c7ce",
-      "major": "mining",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "顺德龙江电商运营招聘",
-      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpsdljdsyy5f2t/",
-      "status": "auto"
+      "title": "猎聘：采矿工程 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E9%87%87%E7%9F%BF%E5%B7%A5%E7%A8%8B%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
     },
     {
       "id": "c3c56f4dc43c3430",
@@ -1055,6 +1090,17 @@
       "status": "auto"
     },
     {
+      "id": "ae22c63162edaf40",
+      "major": "mining",
+      "category": "job",
+      "platform": "前程无忧",
+      "source": "前程无忧",
+      "title": "前程无忧：采矿工程相关结果页",
+      "summary": "已抓取到 前程无忧 的公开搜索页，但页面结构限制了列表解析，请打开原页面查看最新结果。",
+      "url": "https://we.51job.com/pc/search?keyword=%E7%9F%BF%E5%B1%B1%20%E5%AE%9E%E4%B9%A0",
+      "status": "search-page"
+    },
+    {
       "id": "d86883bbc7927bef",
       "major": "mining",
       "category": "job",
@@ -1066,102 +1112,223 @@
       "status": "fallback"
     },
     {
-      "id": "40dacc69797106a9",
+      "id": "52b995e86f8db1ba",
       "major": "mining",
       "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "智能制造（实习&#xef7c）",
-      "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_uyovfvop2fwt?pcm=pc_SearchList",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "排版技术总监招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zppbjszj8r7f/",
       "status": "auto"
     },
     {
-      "id": "2fb4067300fcafea",
+      "id": "4c2163ef52e73d72",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "初中数学主管招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpczsxzg2j6z/",
+      "status": "auto"
+    },
+    {
+      "id": "50ed94e5f93833ba",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "新市场销售工程师招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpxscxsgcs8o5m/",
+      "status": "auto"
+    },
+    {
+      "id": "f5decce4388440f5",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "家具建材仓库管理招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpjjjcckgl6f5a/",
+      "status": "auto"
+    },
+    {
+      "id": "b391250fcc04df1b",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "钢结构检测组长招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpgjgjczc2l8o/",
+      "status": "auto"
+    },
+    {
+      "id": "2f207961a9420db5",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "银行生态BD招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpyxstbdi7z5/",
+      "status": "auto"
+    },
+    {
+      "id": "de533a6f6925bc07",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "咖啡会所服务员招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpkfhsfwy7m5a/",
+      "status": "auto"
+    },
+    {
+      "id": "a70ab3b2520e482c",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "销售绩效专员招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpxsjxzyh3x9/",
+      "status": "auto"
+    },
+    {
+      "id": "e146aa276de3fcb9",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "质量项目管理招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpzlxmglv8u8/",
+      "status": "auto"
+    },
+    {
+      "id": "a1937b42cd2e7f5e",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "筹备营业部负责人招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpcbyybfzrp8x3/",
+      "status": "auto"
+    },
+    {
+      "id": "3a2d6082be46217b",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "ATE测试实习生招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpatecssxso8z5/",
+      "status": "auto"
+    },
+    {
+      "id": "1388c602006b80ea",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "游戏三维渲染师招聘",
+      "summary": "来自 猎聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpyxswzrso7c9/",
+      "status": "auto"
+    },
+    {
+      "id": "7c4f544b4149e474",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "智能客服实习&#xef7c",
+      "title": "智能客服实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_xdx4sqsvl7tw?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "203cfc0b49694d13",
+      "id": "015b2e42ca44e917",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "具身智能实习&#xef7c",
+      "title": "具身智能实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_binngf4kj4oa?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "4f839db9afb81b37",
+      "id": "d13f4a147f7b4774",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "智能制造实习&#xef7c",
+      "title": "智能制造实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_85ntfidsr2vw?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "361ff21cfd7cf1e0",
+      "id": "5e382c0b808d969a",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "智能制造（可实习）",
-      "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_x3pntncktsfn?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "eb6a14d065f60472",
-      "major": "mining",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "智能制造实习&#xef7c(&#xf3e0&#xe080&#xe738&#xe080&#xf35b&#xead7&#xf35b&#xed93)",
+      "title": "智能制造实习&#xed98(&#xf054&#xf2b9&#xf54b&#xf2b9&#xef88&#xeaec&#xef88&#xe779)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_k5havtwoppic?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "6155d36aaaaddf88",
+      "id": "75e8b817915c9149",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "具身智能算法实习&#xef7c",
+      "title": "具身智能算法实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_epqtkis2i5cs?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "15db4c030adbe99f",
+      "id": "88bd2b8017ef8c3e",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "智能组织&#xf3e0&#xea8e&#xe698&#xe853&#xf0c9实习&#xef7c",
+      "title": "智能组织&#xf054&#xe108&#xf341&#xed17&#xf80e实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_cbvkeke3cg7e?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "7e11c471e19b6c37",
+      "id": "f4f11d281d137a74",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "具身智能开发实习&#xef7c",
+      "title": "具身智能开发实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_ndf9k6didblq?pcm=pc_SearchList",
+      "status": "auto"
+    },
+    {
+      "id": "f2848fb761d07049",
+      "major": "mining",
+      "category": "job",
+      "platform": "实习僧",
+      "source": "实习僧",
+      "title": "智能硬&#xf4c5测试实习&#xed98",
+      "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.shixiseng.com/intern/inn_eq6x7jumwjph?pcm=pc_SearchList",
       "status": "auto"
     },
     {
@@ -1198,6 +1365,17 @@
       "status": "fallback"
     },
     {
+      "id": "79fce9ccba0e2484",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：智能矿山 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E6%99%BA%E8%83%BD%E7%9F%BF%E5%B1%B1%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
       "id": "fddd00e747eb45a0",
       "major": "mining",
       "category": "job",
@@ -1231,122 +1409,133 @@
       "status": "fallback"
     },
     {
-      "id": "0fa1500657cb6665",
+      "id": "6c5a80aab661b955",
+      "major": "mining",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：采矿工程 面经",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E9%87%87%E7%9F%BF%E5%B7%A5%E7%A8%8B%20%E9%9D%A2%E7%BB%8F",
+      "status": "fallback"
+    },
+    {
+      "id": "7447f1929439dfa5",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习&#xef7c",
+      "title": "校&#xe6b1实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_bdwlfe0f0ut7?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "401dba3f5b75e972",
+      "id": "ed8df7125b951c8b",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习&#xef7c-梅州",
+      "title": "校&#xe6b1实习&#xed98-梅州",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_hsb5xi9enrgw?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "dd7f6ee3d8f0fd35",
+      "id": "97ae99d5985675bb",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660品牌运营实习&#xef7c",
+      "title": "校&#xe6b1品牌运营实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_qj9kd1wa1to6?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "8d6e75b98d758b6c",
+      "id": "38a063cb93b50215",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "商业业务校&#xf660实习&#xef7c",
+      "title": "商业业务校&#xe6b1实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_hxvm9ppjjpkf?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "c414c32ae6a41303",
+      "id": "46e3c3f7059b4b72",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "【&#xe4ed&#xe738&#xe4ed&#xf4a7校&#xf660】算法实习&#xef7c",
+      "title": "【&#xf0be&#xf54b&#xf0be&#xf602校&#xe6b1】算法实习&#xed98",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_oeip2gwgslna?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "c9a79d6c7106e902",
+      "id": "baf0b9251f187482",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-蔚来顾问-重庆(&#xf3e0&#xe080&#xea7a&#xe8ff&#xf35b&#xe738&#xe4ed)",
+      "title": "校&#xe6b1实习-蔚来顾问-重庆(&#xf054&#xf2b9&#xe4e5&#xe1c7&#xef88&#xf54b&#xf0be)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_lygyhui1t7fh?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "6ec53afaceaca7c4",
+      "id": "5276d1a5e0211939",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-蔚来顾问-万州(&#xf3e0&#xf29f&#xf4a7&#xe080&#xed44&#xe738)",
+      "title": "校&#xe6b1实习-蔚来顾问-万州(&#xf054&#xec22&#xf602&#xf2b9&#xf3c2&#xf54b)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_q0spcak7w59j?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "513f32f113052cd7",
+      "id": "2a4197d46b552e64",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-乐道顾问-涪陵(&#xf3e0&#xe4ed&#xf35b&#xead7&#xead7&#xed44&#xea7a)",
+      "title": "校&#xe6b1实习-乐道顾问-涪陵(&#xf054&#xf0be&#xef88&#xeaec&#xeaec&#xf3c2&#xe4e5)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_le6sxlvob75r?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "567ca9ca8ea578d5",
+      "id": "f1de5bf837c8340e",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-蔚来顾问-大理(&#xf3e0&#xe080&#xe8ff&#xe080&#xe080&#xead7)",
+      "title": "校&#xe6b1实习-蔚来顾问-大理(&#xf054&#xf2b9&#xe1c7&#xf2b9&#xf2b9&#xeaec)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_ogzedc5fz7rp?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "d381c6d78f8e9c0c",
+      "id": "d69c4f7a8a600120",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-乐道顾问-大理(&#xf3e0&#xe080&#xe080&#xe738&#xea7a&#xf29f&#xe8ff)",
+      "title": "校&#xe6b1实习-乐道顾问-大理(&#xf054&#xf2b9&#xf2b9&#xf54b&#xe4e5&#xec22&#xe1c7)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_2nre4rfvflhj?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "c94299c6b20d18b5",
+      "id": "e745f3aaadd0020c",
       "major": "mining",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "校&#xf660实习-蔚来顾问-六盘水(&#xf3e0&#xe4ed&#xe4ed&#xed44&#xed44&#xed44&#xed44)",
+      "title": "校&#xe6b1实习-蔚来顾问-六盘水(&#xf054&#xf0be&#xf0be&#xf3c2&#xf3c2&#xf3c2&#xf3c2)",
       "summary": "来自 实习僧 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_ltpgxyjufkkj?pcm=pc_SearchList",
       "status": "auto"
@@ -1371,17 +1560,6 @@
       "title": "特克斯千汇矿业有限责任公司",
       "summary": "来自 智联招聘 的采矿工程相关公开信息，已按关键词自动归类。",
       "url": "https://www.zhaopin.com/companydetail/CZ483144080.htm",
-      "status": "auto"
-    },
-    {
-      "id": "f99a8f522f56824f",
-      "major": "mining",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "四川发展天瑞矿业有限公司-八号矿-机电技术员（校招）",
-      "summary": "来自 智联招聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC120901920J40906033705.htm",
       "status": "auto"
     },
     {
@@ -1418,17 +1596,6 @@
       "status": "auto"
     },
     {
-      "id": "6d2334e4e0cda17d",
-      "major": "mining",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "四川发展天瑞矿业有限公司-选厂-选矿技术（校招）",
-      "summary": "来自 智联招聘 的采矿工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC120901920J40906032205.htm",
-      "status": "auto"
-    },
-    {
       "id": "6e005b15af868121",
       "major": "mining",
       "category": "job",
@@ -1451,122 +1618,133 @@
       "status": "fallback"
     },
     {
-      "id": "d3c377f7429c93ca",
-      "major": "underground",
+      "id": "49ee1c31f9243611",
+      "major": "mining",
       "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "&#xf10d务实习&#xef7c",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_xdlkzdbbykwd?pcm=pc_SearchList",
-      "status": "auto"
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：矿业 校招",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E7%9F%BF%E4%B8%9A%20%E6%A0%A1%E6%8B%9B",
+      "status": "fallback"
     },
     {
-      "id": "7dade20f3c3cd5b2",
+      "id": "ede73c0a5e9fdf74",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xf10d务部实习&#xef7c",
+      "title": "&#xebb0务部实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_jrcvmwcebme4?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "559d5c245c92c275",
+      "id": "cda328fcd41579b7",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "总&#xe5b2办助理",
+      "title": "&#xebb0务实习&#xed98",
+      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.shixiseng.com/intern/inn_xdlkzdbbykwd?pcm=pc_SearchList",
+      "status": "auto"
+    },
+    {
+      "id": "1f50110b4f308e26",
+      "major": "underground",
+      "category": "job",
+      "platform": "实习僧",
+      "source": "实习僧",
+      "title": "总&#xf390办助理",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_de7rvopnsha6?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "ed8009fbb8ec15b2",
+      "id": "64ec1ba41ba30172",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "建筑&#xee1f&#xea74&#xe716助理",
+      "title": "建筑&#xf822&#xe945&#xe14c助理",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_xd4napsiwy00?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "ce20995566f84a39",
+      "id": "866006c08f83f46e",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "室内&#xee1f&#xea74&#xe716助理",
+      "title": "室内&#xf822&#xe945&#xe14c助理",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_av0bas2pmlfj?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "cbec7d8fe19a7567",
+      "id": "4f067b2d214a5638",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "商务实习&#xef7c",
+      "title": "商务实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_djeudfk5ktnr?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "fa8280e0d57ad623",
+      "id": "e413705e02477b56",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "文案编辑实习&#xef7c",
+      "title": "文案编辑实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_nzaekiqdymka?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "8fffc7f6c46af0e7",
+      "id": "1a0e06b75c7a7afd",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "城&#xe714分析实习&#xef7c",
+      "title": "城&#xf181分析实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_hdqux2ha0hlk?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "4800418a7852f81d",
+      "id": "770706cc0ad675fb",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xf3e0&#xf852&#xf852城&#xe714&#xf660商实习&#xef7c",
+      "title": "&#xf054&#xf2c3&#xf2c3城&#xf181&#xe6b1商实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_guopz26fnbwq?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "41284e3987f9280a",
+      "id": "b77adbe88c7da478",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "大众点评城&#xe714营销实习&#xef7c",
+      "title": "大众点评城&#xf181营销实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_dq5oywp2akte?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "ef84978f1093bc89",
+      "id": "d30695b1000e4bb7",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "城&#xe714战略与公共&#xf323策研究实习&#xef7c",
+      "title": "城&#xf181战略与公共&#xee48策研究实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_fh96ntmliomr?pcm=pc_SearchList",
       "status": "auto"
@@ -1649,136 +1827,15 @@
       "status": "fallback"
     },
     {
-      "id": "0a8f96fca34c7670",
+      "id": "6cdd894c2bb67543",
       "major": "underground",
       "category": "job",
       "platform": "猎聘",
       "source": "猎聘",
-      "title": "主播招商专员招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpzbzszy3t7r/",
-      "status": "auto"
-    },
-    {
-      "id": "2f1554b7255c0bb5",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "漫画产品经理招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpmhcpjl10u10g/",
-      "status": "auto"
-    },
-    {
-      "id": "638cf266db192050",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "市场部条线副总招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpscbtxfz5g3l/",
-      "status": "auto"
-    },
-    {
-      "id": "eff2ebdf166aea39",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "反洗钱调查专员招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpfxqdczy1z9m/",
-      "status": "auto"
-    },
-    {
-      "id": "1711178ccac4a38d",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "新市场销售工程师招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpxscxsgcs8o5m/",
-      "status": "auto"
-    },
-    {
-      "id": "a4b10262b495282e",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "经销商发展主管招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpjxsfzzg7n6x/",
-      "status": "auto"
-    },
-    {
-      "id": "48edbb80504623f0",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "推拿技师足疗技师招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zptnjszljs2f3s/",
-      "status": "auto"
-    },
-    {
-      "id": "4022cabfc5712dc2",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "应用集成架构师招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpyyjcjgs10v7n/",
-      "status": "auto"
-    },
-    {
-      "id": "7e7f07e6737ba949",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "海外站外推广专员招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zphwzwtgzy10t6z/",
-      "status": "auto"
-    },
-    {
-      "id": "4527051a14ae1204",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "电动工具产品设计招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpddgjcpsj2t9k/",
-      "status": "auto"
-    },
-    {
-      "id": "702f4c4c1aa79869",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "肉食品销售经理招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zprspxsjl6b5a/",
-      "status": "auto"
-    },
-    {
-      "id": "f4d1c8a0e9363ac1",
-      "major": "underground",
-      "category": "job",
-      "platform": "猎聘",
-      "source": "猎聘",
-      "title": "顺德龙江电商运营招聘",
-      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.liepin.com/zpsdljdsyy5f2t/",
-      "status": "auto"
+      "title": "猎聘：城市地下空间工程 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E5%9F%8E%E5%B8%82%E5%9C%B0%E4%B8%8B%E7%A9%BA%E9%97%B4%E5%B7%A5%E7%A8%8B%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
     },
     {
       "id": "9d9f0c61d8ee7be4",
@@ -1836,12 +1893,23 @@
       "status": "fallback"
     },
     {
-      "id": "d27dd14a09f58a97",
+      "id": "c211e3964974d439",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "猎聘：盾构 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://www.liepin.com/zhaopin/?key=%E7%9B%BE%E6%9E%84%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
+      "id": "90cb220401019fa9",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "隧道&#xe5b2&#xebc2项目助理/专员",
+      "title": "隧道&#xf390&#xf216项目助理/专员",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_jlzkdlovz3qd?pcm=pc_SearchList",
       "status": "auto"
@@ -1913,6 +1981,17 @@
       "status": "auto"
     },
     {
+      "id": "8d2fde699bafd94a",
+      "major": "underground",
+      "category": "job",
+      "platform": "前程无忧",
+      "source": "前程无忧",
+      "title": "前程无忧：隧道 实习",
+      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
+      "url": "https://we.51job.com/pc/search?keyword=%E9%9A%A7%E9%81%93%20%E5%AE%9E%E4%B9%A0",
+      "status": "fallback"
+    },
+    {
       "id": "d4758af3348172f1",
       "major": "underground",
       "category": "job",
@@ -1924,168 +2003,179 @@
       "status": "fallback"
     },
     {
-      "id": "928fa74e4f603ed0",
+      "id": "0bd0dd05e99f8b96",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "排版技术总监招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zppbjszj8r7f/",
+      "status": "auto"
+    },
+    {
+      "id": "76a6f6e17ebc4167",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "初中数学主管招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpczsxzg2j6z/",
+      "status": "auto"
+    },
+    {
+      "id": "1711178ccac4a38d",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "新市场销售工程师招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpxscxsgcs8o5m/",
+      "status": "auto"
+    },
+    {
+      "id": "e0814810e83334ab",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "家具建材仓库管理招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpjjjcckgl6f5a/",
+      "status": "auto"
+    },
+    {
+      "id": "5c821af602f06d3a",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "钢结构检测组长招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpgjgjczc2l8o/",
+      "status": "auto"
+    },
+    {
+      "id": "e48af10987faf56a",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "银行生态BD招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpyxstbdi7z5/",
+      "status": "auto"
+    },
+    {
+      "id": "300e5116377b844a",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "咖啡会所服务员招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpkfhsfwy7m5a/",
+      "status": "auto"
+    },
+    {
+      "id": "baaf638c38b5880d",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "销售绩效专员招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpxsjxzyh3x9/",
+      "status": "auto"
+    },
+    {
+      "id": "86395e7885c59917",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "质量项目管理招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpzlxmglv8u8/",
+      "status": "auto"
+    },
+    {
+      "id": "0844e3d4eaae7bcf",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "筹备营业部负责人招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpcbyybfzrp8x3/",
+      "status": "auto"
+    },
+    {
+      "id": "90ba4a11b11a29b7",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "ATE测试实习生招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpatecssxso8z5/",
+      "status": "auto"
+    },
+    {
+      "id": "545d3f1d2ce4af46",
+      "major": "underground",
+      "category": "job",
+      "platform": "猎聘",
+      "source": "猎聘",
+      "title": "游戏三维渲染师招聘",
+      "summary": "来自 猎聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
+      "url": "https://www.liepin.com/zpyxswzrso7c9/",
+      "status": "auto"
+    },
+    {
+      "id": "8f2a46086f1b682c",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xe5b2&#xebc2实习&#xef7c",
+      "title": "&#xf390&#xf216实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_qxyaqutiehiq?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "ebf967e9bf8a9b25",
+      "id": "b3fb06a2d0f9afcd",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "&#xe5b2&#xebc2项目助理",
+      "title": "&#xf390&#xf216项目助理",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_2lrul4nqq5jn?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "a5505b2fcbe8ec96",
+      "id": "8cbb1ce7e1713933",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "金融&#xe5b2&#xebc2实习",
+      "title": "金融&#xf390&#xf216实习",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_uepub98lqcqh?pcm=pc_SearchList",
       "status": "auto"
     },
     {
-      "id": "3b3e016f3f85e682",
+      "id": "c41d37ca04e69c49",
       "major": "underground",
       "category": "job",
       "platform": "实习僧",
       "source": "实习僧",
-      "title": "店铺&#xe5b2&#xebc2实习&#xef7c",
+      "title": "店铺&#xf390&#xf216实习&#xed98",
       "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
       "url": "https://www.shixiseng.com/intern/inn_5jkhpm8er4it?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "4704f08407e66e1a",
-      "major": "underground",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "金融&#xe5b2&#xebc2实习&#xef7c",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_60gzvjcih885?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "dc24d5cd7341bee4",
-      "major": "underground",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "算法&#xe5b2&#xebc2实习&#xef7c",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_riv9tx5tgwah?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "7dc865aa067f1e47",
-      "major": "underground",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "&#xe5b2业&#xe5b2&#xebc2实习&#xef7c",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_bssjlxjkrctz?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "4c39e8ba7e504a93",
-      "major": "underground",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "实习招投标专员及工程咨询助理",
-      "summary": "来自 智联招聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CCL1298546080J41056530802.htm",
-      "status": "auto"
-    },
-    {
-      "id": "d37f553d396b0295",
-      "major": "underground",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "项目助理【2027届】",
-      "summary": "来自 智联招聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC545768580J40978669208.htm",
-      "status": "auto"
-    },
-    {
-      "id": "ef379bb9b38c2382",
-      "major": "underground",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "硚口 音乐测评 线上面试（双休+五险一金）",
-      "summary": "来自 智联招聘 的城市地下空间工程相关面试/经验内容，请打开原链接查看完整信息。",
-      "url": "https://www.zhaopin.com/jobdetail/CCL1530795960J40892744111.htm",
-      "status": "auto"
-    },
-    {
-      "id": "348ea0e9ed328e0d",
-      "major": "underground",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "施工监测实习生",
-      "summary": "来自 智联招聘 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.zhaopin.com/jobdetail/CC629759720J40977515915.htm",
-      "status": "auto"
-    },
-    {
-      "id": "c91f84205734113c",
-      "major": "underground",
-      "category": "job",
-      "platform": "智联招聘",
-      "source": "智联招聘",
-      "title": "四川志德岩土工程有限责任公司",
-      "summary": "来自 智联招聘 的城市地下空间工程相关公开信息，已按关键词自动归类。",
-      "url": "https://www.zhaopin.com/companydetail/CZ629759720.htm",
-      "status": "auto"
-    },
-    {
-      "id": "b2ecf58c99af6db2",
-      "major": "underground",
-      "category": "job",
-      "platform": "应届生求职网",
-      "source": "应届生求职网",
-      "title": "应届生求职网：地铁工程 实习",
-      "summary": "该来源本次自动抓取受限，已保留公开搜索入口，方便用户进入原平台查看。",
-      "url": "https://www.yingjiesheng.com/so.php?word=%E5%9C%B0%E9%93%81%E5%B7%A5%E7%A8%8B%20%E5%AE%9E%E4%B9%A0",
-      "status": "fallback"
-    },
-    {
-      "id": "3290c2fe8d801a22",
-      "major": "underground",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "监测研究部实习&#xef7c",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_f1vdcvd3sqcl?pcm=pc_SearchList",
-      "status": "auto"
-    },
-    {
-      "id": "24dafbf45204ea9e",
-      "major": "underground",
-      "category": "job",
-      "platform": "实习僧",
-      "source": "实习僧",
-      "title": "现&#xf278监测助理",
-      "summary": "来自 实习僧 的城市地下空间工程相关实习/就业信息，请以原网站发布时间和要求为准。",
-      "url": "https://www.shixiseng.com/intern/inn_iymmqejmfuef?pcm=pc_SearchList",
       "status": "auto"
     }
   ]
